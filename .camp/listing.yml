@@ -1,0 +1,18 @@
+name: tiny_multilang2
+summary: This plugin will make the creation of multilingual contents on Moodle much more easier with TinyMCE editor.
+description: |
+  The plugin is developed to work with the optionally installed <a href="https://github.com/iarenaza/moodle-filter_multilang2">Iñaki Arenaza's multilang2 filter</a>,
+  and this plugin is the adaption on his plugin for TinyMCE editor. It will work with TinyMCE 6 that is included in Moodle ≥ 4.1.
+
+  After the installation there is a new Button (with a globe icon) and a menu entry in the Format section where you can select a language.
+  Clicking on a language entry adds a language opening and closing tag to your text at the current cursor position. If there is a selection
+  then the language tags are places around the selection. In case you use the highlighting option and see the yellow language tags, you may
+  click one of these tags then select a new language from the menu and that will change the language of the existing tag. You may also remove
+  it by hitting the backspace or delete key. This will remove the tag, and it's counterpart in case the formatting is correct.
+labels:
+  - fully-free
+category: tiny
+links:
+  docs: https://github.com/srobotta/moodle-tiny_multilang2
+  issues: https://github.com/srobotta/moodle-tiny_multilang2/issues
+
